@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="pt-AO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17251c">
+  <meta name="description" content="SB Garrafeira: vinhos, whisky, champanhe e espumantes a preços acessíveis em Angola.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' data: blob:; img-src 'self' data: blob: https:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self' https://wa.me; frame-ancestors 'none'; base-uri 'none'; object-src 'none'">
+  <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
+  <title>SB Garrafeira — bons brindes, bons preços</title>
+  <style>
+    :root{--green:#17251c;--green2:#2c4030;--cream:#f7f4ed;--paper:#fffdf8;--gold:#c8a35d;--wine:#762f39;--ink:#242820;--muted:#77776f;--line:#e7e2d7;--serif:Georgia,"Times New Roman",serif;--sans:"Segoe UI",Arial,sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}button,input{font:inherit}a{color:inherit;text-decoration:none}
+    .announcement{padding:9px;text-align:center;background:var(--wine);color:#fff9ee;font-size:10px;letter-spacing:.14em;text-transform:uppercase}
+    .site-header{position:relative;z-index:3;background:var(--paper);border-bottom:1px solid var(--line)}.header-inner{width:min(1200px,calc(100% - 48px));min-height:84px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:25px}
+    .brand{display:flex;align-items:center;gap:11px;flex-shrink:0}.brand-mark{width:43px;height:43px;display:grid;place-items:center;border:1px solid var(--gold);color:var(--gold);font:20px var(--serif);letter-spacing:-.08em}.brand-name{display:block;color:var(--green);font:20px var(--serif);letter-spacing:.08em}.brand-caption{display:block;margin-top:4px;color:var(--muted);font-size:8px;letter-spacing:.18em;text-transform:uppercase}
+    .main-nav{display:flex;gap:clamp(12px,2.1vw,28px);font-size:11px;color:#50544c}.main-nav a:hover{color:var(--wine)}.header-actions{display:flex;align-items:center;gap:10px}.search{width:175px;padding:10px;border:1px solid var(--line);background:transparent;font-size:11px;outline:none}.search:focus{border-color:var(--gold)}.cart-button{display:flex;align-items:center;gap:7px;padding:9px 11px;border:1px solid var(--green);background:var(--green);color:white;cursor:pointer;font-size:10px}.cart-count{width:19px;height:19px;display:grid;place-items:center;border-radius:50%;background:var(--gold);color:var(--green);font-size:10px}
+    .hero{min-height:510px;overflow:hidden;background:var(--green);color:#fffaf0}.hero-inner{position:relative;width:min(1200px,calc(100% - 48px));min-height:510px;margin:auto;display:flex;align-items:center}.hero-copy{position:relative;z-index:1;width:54%;padding:65px 0}.eyebrow{display:flex;align-items:center;gap:10px;color:var(--gold);font-size:9px;letter-spacing:.2em;text-transform:uppercase}.eyebrow:before{width:26px;height:1px;background:currentColor;content:""}
+    h1{max-width:570px;margin:20px 0 17px;font:58px/1.04 var(--serif);font-weight:400;letter-spacing:-.035em}h1 em{color:#d7bd85;font-weight:400}.hero-copy p{max-width:425px;color:#d3d7cc;font-size:13px;line-height:1.85}.hero-buttons{display:flex;align-items:center;gap:22px;margin-top:27px}.button-primary{min-height:45px;display:inline-flex;align-items:center;justify-content:center;padding:0 20px;border:1px solid var(--gold);background:var(--gold);color:var(--green);cursor:pointer;font-size:10px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;transition:.2s}.button-primary:hover{background:transparent;color:var(--gold)}.hero-link{font-size:11px}.hero-link span{padding-left:7px;color:var(--gold)}
+    .shelf-art{position:absolute;inset:0 -24px 0 auto;width:55%;overflow:hidden;background-image:linear-gradient(90deg,var(--green) 0%,rgba(23,37,28,.16) 32%,rgba(23,37,28,.05) 100%),url("garrafeira-real.jpg");background-position:center;background-size:cover;box-shadow:inset 0 0 80px #0006}
+    .shelf-art:before{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,20,15,.08),rgba(12,20,15,.18));content:""}.bottle-row{display:none}
+    .bottle{position:relative;width:36px;height:110px;margin-bottom:12px;border-radius:9px 9px 5px 5px;background:linear-gradient(90deg,#101b15,#466044 45%,#132019);box-shadow:9px 10px 15px #0006}.bottle:before{position:absolute;top:-25px;left:11px;width:14px;height:30px;border-radius:3px 3px 0 0;background:linear-gradient(90deg,#493224,#98724c,#3e2d23);content:""}.bottle:after{position:absolute;top:48px;right:3px;left:3px;height:32px;background:linear-gradient(110deg,#e6d9bb,#fff4d8 50%,#c8b78f);content:""}.bottle:nth-child(3n){height:128px;background:linear-gradient(90deg,#201714,#553123 52%,#241712)}.bottle:nth-child(4n):after{background:linear-gradient(110deg,#b99f63,#eddda5 52%,#9f8349)}.bottle:nth-child(7n){background:linear-gradient(90deg,#26191a,#673b3d 50%,#211719)}.hero-note{position:absolute;right:27px;bottom:22px;color:#fff9eebd;font:italic 12px var(--serif)}
+    .benefits{display:grid;grid-template-columns:repeat(3,1fr);background:var(--paper);border-bottom:1px solid var(--line)}.benefit{min-height:83px;display:flex;align-items:center;justify-content:center;gap:12px;padding:12px;border-right:1px solid var(--line)}.benefit:last-child{border:0}.benefit-icon{color:var(--wine);font:22px var(--serif)}.benefit strong{display:block;color:var(--green);font:15px var(--serif);font-weight:400}.benefit small{display:block;margin-top:4px;color:var(--muted);font-size:9px}
+    .catalog{width:min(1200px,calc(100% - 48px));margin:auto;padding:75px 0 80px}.section-heading{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:27px}.section-heading .eyebrow,.story-copy .eyebrow{color:var(--wine)}h2{margin:10px 0 0;color:var(--green);font:38px/1.15 var(--serif);font-weight:400;letter-spacing:-.025em}.section-intro{max-width:390px;margin:0 0 3px;color:var(--muted);font-size:11px;line-height:1.7}
+    .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:23px}.filter-button{padding:10px 14px;border:1px solid var(--line);background:transparent;color:#65665f;cursor:pointer;font-size:10px}.filter-button:hover,.filter-button[aria-pressed=true]{border-color:var(--green);background:var(--green);color:white}
+    .product-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.product-card{min-width:0;padding:12px;border:1px solid var(--line);background:var(--paper);transition:.2s}.product-card:hover{transform:translateY(-3px);box-shadow:0 12px 30px #24221b12}.product-visual{position:relative;height:184px;display:grid;place-items:center;overflow:hidden;background:#f1eee5}.product-visual:before{position:absolute;right:-20px;bottom:-60px;width:190px;height:150px;border:1px solid #c8a35d40;border-radius:50%;content:""}.product-visual:after{position:absolute;bottom:14px;width:72px;height:6px;border-radius:50%;background:#24221b28;filter:blur(4px);content:""}
+    .bottle-product{position:relative;z-index:1;width:48px;height:125px;margin-top:20px;border:1px solid #ffffff30;border-radius:11px 11px 7px 7px;background:linear-gradient(90deg,#14251d,#35533c 42%,#1b2b21 80%,#101b15);box-shadow:8px 11px 16px #221e1633}.bottle-product:before{position:absolute;top:-27px;left:15px;width:16px;height:31px;border-radius:3px 3px 0 0;background:linear-gradient(90deg,#5b3727,#a9784d,#493022);content:""}.bottle-product:after{position:absolute;top:50px;right:4px;left:4px;height:39px;display:grid;place-items:center;background:linear-gradient(110deg,#d9cba9,#f8efd9 52%,#c1b18d);color:#3b3426;content:attr(data-label);font:7px/1.1 var(--serif);text-align:center;white-space:pre-line}
+    .bottle-product.whisky{width:62px;height:110px;margin-top:15px;border-radius:8px 8px 12px 12px;background:linear-gradient(90deg,#704018,#bf7735 42%,#713e1d 85%)}.bottle-product.whisky:before{top:-23px;left:19px;width:24px;height:25px;background:linear-gradient(90deg,#25221c,#8b7951,#28231a)}.bottle-product.whisky:after{top:38px;height:43px}.bottle-product.bubbly{width:44px;height:134px;border-radius:12px 12px 8px 8px;background:linear-gradient(90deg,#bb9b48,#e2c76f 42%,#93783a 90%)}.bottle-product.bubbly:before{top:-29px;left:12px;width:18px;height:32px;background:linear-gradient(90deg,#aa2338,#df5262,#972239)}
+    .product-tag{position:absolute;top:10px;left:10px;z-index:2;padding:6px 8px;background:var(--wine);color:white;font-size:8px;letter-spacing:.08em;text-transform:uppercase}.product-category{margin:15px 0 5px;color:var(--wine);font-size:8px;letter-spacing:.12em;text-transform:uppercase}.product-title{min-height:40px;margin:0;color:var(--green);font:16px/1.25 var(--serif);font-weight:400}.product-detail{margin:5px 0 12px;color:var(--muted);font-size:9px}.product-bottom{display:flex;align-items:center;justify-content:space-between;gap:7px}.product-price{color:var(--green);font-size:13px;font-weight:700}.product-price small{display:block;margin-top:3px;color:var(--muted);font-size:8px;font-weight:400}.add-button{width:34px;height:34px;display:grid;place-items:center;border:1px solid var(--green);background:transparent;color:var(--green);cursor:pointer;font-size:20px}.add-button:hover{background:var(--green);color:white}.empty-state{grid-column:1/-1;padding:40px;text-align:center;color:var(--muted)}.price-note{margin-top:19px;color:var(--muted);font-size:9px;line-height:1.7}
+    .story{display:grid;grid-template-columns:1fr 1fr;min-height:300px;background:#eee8dc}.story-art{position:relative;display:grid;min-height:300px;place-items:center;overflow:hidden;background:radial-gradient(ellipse at 50% 92%,#c5a46542,transparent 49%),linear-gradient(135deg,#d9d0be,#eee9df)}.story-art:before,.story-art:after{position:absolute;width:220px;height:220px;border:1px solid #762f3938;border-radius:50%;content:""}.story-art:after{width:275px;height:275px;border-color:#762f3920}.story-badge{position:relative;z-index:1;width:130px;height:130px;display:grid;place-content:center;border:1px solid var(--gold);border-radius:50%;background:var(--green);color:#f2dfb6;text-align:center}.story-badge strong{font:36px var(--serif);letter-spacing:-.08em}.story-badge span{margin-top:-17px;font-size:7px;letter-spacing:.17em;text-transform:uppercase}.story-copy{align-self:center;max-width:480px;padding:45px clamp(28px,7vw,95px)}.story-copy h2{font-size:34px}.story-copy p{margin:16px 0 20px;color:#65665f;font-size:11px;line-height:1.85}.text-link{color:var(--wine);font-size:10px;font-weight:700}.text-link span{padding-left:7px}
+    .contact-strip{width:min(1200px,calc(100% - 48px));margin:auto;padding:27px 0;display:flex;align-items:center;justify-content:space-between;gap:20px;border-bottom:1px solid var(--line)}.contact-strip strong{display:block;color:var(--green);font:19px var(--serif);font-weight:400}.contact-strip small{display:block;margin-top:5px;color:var(--muted);font-size:9px}.contact-strip .button-primary{min-height:41px}.site-footer{padding:24px;background:var(--green);color:#d7d9d2}.footer-inner{width:min(1200px,100%);margin:auto;display:flex;align-items:center;justify-content:space-between;gap:20px;font-size:9px;line-height:1.6}.footer-brand{color:#e7d2a6;font:15px var(--serif);letter-spacing:.1em}.footer-note{max-width:560px;color:#b7bcb3;text-align:right}
+    .toast{position:fixed;right:20px;bottom:20px;z-index:8;max-width:calc(100% - 40px);padding:13px 18px;background:var(--green);color:white;box-shadow:0 8px 25px #0003;font-size:11px;opacity:0;pointer-events:none;transform:translateY(10px);transition:.2s}.toast.visible{opacity:1;transform:translateY(0)}.cart-panel{position:fixed;inset:0 0 0 auto;z-index:10;width:min(420px,100%);display:flex;flex-direction:column;padding:23px;background:var(--paper);box-shadow:-15px 0 50px #0003;transform:translateX(105%);transition:transform .25s}.cart-panel.open{transform:translateX(0)}.cart-backdrop{position:fixed;inset:0;z-index:9;background:#0f15116b;opacity:0;pointer-events:none;transition:opacity .25s}.cart-backdrop.open{opacity:1;pointer-events:auto}.cart-heading{display:flex;align-items:center;justify-content:space-between;padding-bottom:16px;border-bottom:1px solid var(--line)}.cart-heading h2{margin:0;font-size:26px}.close-cart{width:35px;height:35px;border:1px solid var(--line);background:transparent;cursor:pointer;font-size:20px}.cart-items{flex:1;overflow:auto}.cart-empty{padding:30px 0;color:var(--muted);font-size:12px}.cart-item{display:grid;grid-template-columns:1fr auto;gap:5px 12px;padding:14px 0;border-bottom:1px solid var(--line)}.cart-item strong{color:var(--green);font:15px var(--serif);font-weight:400}.cart-item span{color:var(--muted);font-size:10px}.cart-item button{grid-column:2;grid-row:1/3;align-self:center;border:0;background:none;color:var(--wine);cursor:pointer;font-size:9px;text-decoration:underline}.cart-summary{padding-top:16px;border-top:1px solid var(--line)}.cart-total{display:flex;justify-content:space-between;margin-bottom:14px;color:var(--green);font-size:12px;font-weight:700}.checkout-button{width:100%}.checkout-button[aria-disabled=true]{border-color:#b4b1a8;background:#b4b1a8}
+    .footer-links{display:flex;flex-wrap:wrap;gap:14px;margin-top:8px}.footer-links button,.footer-links a{border:0;background:none;padding:0;color:#d7d9d2;cursor:pointer;font-size:9px;text-decoration:underline}
+    .modal-backdrop{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:18px;background:#0f1511ad;opacity:0;pointer-events:none;transition:.2s}.modal-backdrop.open{opacity:1;pointer-events:auto}.admin-modal{width:min(760px,100%);max-height:calc(100vh - 36px);overflow:auto;padding:24px;background:var(--paper);box-shadow:0 20px 60px #0005}.modal-heading{display:flex;align-items:center;justify-content:space-between;gap:15px;padding-bottom:14px;border-bottom:1px solid var(--line)}.modal-heading h2{margin:0;font-size:27px}.admin-layout{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding-top:18px}.admin-form,.admin-products{min-width:0}.admin-form h3,.admin-products h3{margin:0 0 12px;color:var(--green);font:17px var(--serif);font-weight:400}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.form-field{display:flex;flex-direction:column;gap:5px;color:var(--muted);font-size:9px}.form-field.full{grid-column:1/-1}.form-field input,.form-field select{width:100%;min-height:38px;border:1px solid var(--line);padding:8px;background:white;color:var(--ink);outline:none}.form-field input:focus,.form-field select:focus{border-color:var(--gold)}.image-preview{display:grid;width:100%;height:130px;place-items:center;overflow:hidden;border:1px dashed var(--line);background:#f1eee5}.image-preview img{width:100%;height:100%;object-fit:contain}.admin-actions{display:flex;gap:8px;margin-top:12px}.admin-actions .button-primary{min-height:41px}.secondary-button{min-height:41px;padding:0 14px;border:1px solid var(--line);background:white;cursor:pointer;font-size:9px}.admin-list{max-height:390px;overflow:auto}.admin-list-item{display:grid;grid-template-columns:46px 1fr auto;align-items:center;gap:9px;padding:9px 0;border-bottom:1px solid var(--line)}.admin-thumb{width:46px;height:46px;display:grid;place-items:center;overflow:hidden;background:#f1eee5}.admin-thumb img{width:100%;height:100%;object-fit:contain}.admin-list-item strong{display:block;color:var(--green);font:14px var(--serif);font-weight:400}.admin-list-item small{display:block;margin-top:3px;color:var(--muted);font-size:8px}.admin-list-actions{display:flex;gap:5px}.admin-list-actions button{padding:7px;border:1px solid var(--line);background:white;color:var(--green);cursor:pointer;font-size:8px}.login-panel{max-width:390px;margin:auto}.login-panel p{color:var(--muted);font-size:11px;line-height:1.7}.login-panel input{width:100%;min-height:43px;margin:8px 0;border:1px solid var(--line);padding:10px}.login-panel .button-primary{width:100%;margin-top:6px}.privacy-text{max-width:760px;padding:5px}.privacy-text h2{margin-bottom:18px}.privacy-text h3{margin:18px 0 6px;color:var(--green);font:18px var(--serif);font-weight:400}.privacy-text p,.privacy-text li{color:#62655d;font-size:11px;line-height:1.75}.privacy-text ul{padding-left:18px}.product-image{width:100%;height:100%;object-fit:contain;position:absolute;z-index:1}.product-visual.has-image{background:#fff}.product-visual.has-image:before,.product-visual.has-image:after{display:none}.published-status{display:inline-block;margin-bottom:8px;padding:5px 8px;background:#eef1e9;color:var(--green);font-size:8px}
+    @media(max-width:950px){.header-inner{width:calc(100% - 36px);gap:13px}.main-nav{gap:12px}.search{width:135px}.hero-inner,.catalog{width:calc(100% - 40px)}.hero-copy{width:58%}.shelf-art{width:58%}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:650px){.announcement{font-size:8px}.header-inner{width:calc(100% - 28px);min-height:66px;flex-wrap:wrap;gap:0}.brand-mark{width:36px;height:36px;font-size:18px}.brand-name{font-size:17px}.header-actions{gap:6px}.search{width:min(34vw,135px);padding:8px;font-size:9px}.cart-button{gap:5px;padding:7px;font-size:9px}.main-nav{order:3;width:100%;justify-content:space-between;padding:0 0 11px;font-size:9px}.hero,.hero-inner{min-height:550px}.hero-inner{width:100%;align-items:flex-start}.hero-copy{width:auto;padding:45px 23px 0}.hero-copy p{max-width:350px;font-size:11px}h1{font-size:clamp(42px,12vw,54px);margin:16px 0 13px}.hero-buttons{gap:13px;margin-top:20px}.button-primary{min-height:41px;padding:0 14px;font-size:9px}.shelf-art{top:255px;right:0;bottom:0;width:100%;height:295px;opacity:.8}.shelf-art:after{position:absolute;inset:0;background:linear-gradient(180deg,var(--green),transparent 36%);content:""}.bottle-row{inset:12px 0 0 12px;gap:9px 2px}.hero-note{right:15px;bottom:12px;font-size:9px}.benefit{min-height:77px;flex-direction:column;gap:2px;padding:8px 3px;text-align:center}.benefit-icon{font-size:18px}.benefit strong{font-size:11px}.benefit small{font-size:7px;line-height:1.4}.catalog{width:calc(100% - 28px);padding:52px 0 55px}.section-heading{align-items:flex-start;flex-direction:column;gap:8px;margin-bottom:18px}h2{font-size:32px}.section-intro{font-size:10px}.filters{gap:5px;margin-bottom:14px}.filter-button{padding:8px 9px;font-size:9px}.product-grid{gap:9px}.product-card{padding:7px 7px 11px}.product-visual{height:143px}.bottle-product{transform:scale(.84)}.product-tag{top:6px;left:6px;padding:5px;font-size:7px}.product-category{margin-top:11px;font-size:7px}.product-title{min-height:37px;font-size:14px}.product-detail{min-height:22px;margin:4px 0 8px;font-size:8px}.product-price{font-size:11px}.product-price small{font-size:7px}.add-button{width:30px;height:30px}.price-note{font-size:8px}.story{grid-template-columns:1fr}.story-art{min-height:215px}.story-copy{padding:30px 23px 37px}.story-copy h2{font-size:30px}.contact-strip{width:calc(100% - 28px);align-items:flex-start;flex-direction:column;padding:22px 0}.footer-inner{align-items:flex-start;flex-direction:column}.footer-note{text-align:left}}
+    @media(max-width:650px){.admin-layout{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}.form-field.full{grid-column:auto}.admin-modal{padding:18px}.admin-list{max-height:none}}
+    .age-gate{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:20px;background:rgba(12,20,15,.94)}.age-gate[hidden]{display:none}.age-card{width:min(440px,100%);padding:32px;border:1px solid rgba(200,163,93,.55);background:var(--paper);text-align:center}.age-card .brand-mark{margin:0 auto 16px}.age-card h2{margin:12px 0;font-size:30px}.age-card p{color:var(--muted);font-size:11px;line-height:1.75}.age-actions{display:flex;gap:8px;justify-content:center;margin-top:20px}.age-actions button{min-width:150px}.age-actions .secondary-button{min-height:45px}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition-duration:.01ms!important}}
+  </style>
+</head>
+<body>
+  <div class="age-gate" id="age-gate" role="dialog" aria-modal="true" aria-labelledby="age-title" hidden>
+    <div class="age-card">
+      <span class="brand-mark" aria-hidden="true">SB</span>
+      <h2 id="age-title">Confirmação de idade</h2>
+      <p>Este site apresenta bebidas alcoólicas. Ao continuar, declara ter pelo menos 18 anos e aceitar consumir com responsabilidade.</p>
+      <div class="age-actions">
+        <button class="button-primary" type="button" id="age-confirm">Tenho 18 anos ou mais</button>
+        <button class="secondary-button" type="button" id="age-reject">Sou menor</button>
+      </div>
+    </div>
+  </div>
+  <div class="announcement">Selecção cuidada · preços acessíveis · um brinde à vida</div>
+  <header class="site-header"><div class="header-inner">
+    <a class="brand" href="#" aria-label="SB Garrafeira, página inicial"><span class="brand-mark" aria-hidden="true">SB</span><span><span class="brand-name">SB GARRAFEIRA</span><span class="brand-caption">Bons brindes, bons preços</span></span></a>
+    <nav class="main-nav" aria-label="Navegação principal"><a href="#catalogo">Catálogo</a><a href="#catalogo" data-nav-filter="vinho">Vinhos</a><a href="#catalogo" data-nav-filter="whisky">Whisky</a><a href="#catalogo" data-nav-filter="espumante">Espumantes</a><a href="#sobre">A SB</a></nav>
+    <div class="header-actions"><label for="product-search" style="position:absolute;left:-10000px">Pesquisar produtos</label><input class="search" id="product-search" type="search" placeholder="Pesquisar produtos..." autocomplete="off"><button class="cart-button" id="open-cart" type="button" aria-label="Abrir carrinho">Carrinho <span class="cart-count" id="cart-count" aria-live="polite">0</span></button></div>
+  </div></header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title"><div class="hero-inner">
+      <div class="hero-copy"><div class="eyebrow">Da nossa garrafeira para a sua mesa</div><h1 id="hero-title">O brinde certo.<br><em>Sem gastar demais.</em></h1><p>Vinhos, whisky e borbulhas para cada ocasião — uma selecção de marcas conhecidas com preços pensados para o dia a dia em Angola.</p><div class="hero-buttons"><a class="button-primary" href="#catalogo">Explorar catálogo</a><a class="hero-link" href="#sobre">Conheça a SB <span>→</span></a></div></div>
+      <div class="shelf-art" aria-label="Garrafeira com garrafas reais de vinho" role="img"><span class="hero-note">Escolhas para partilhar</span></div>
+    </div></section>
+    <section class="benefits" aria-label="Vantagens da SB"><div class="benefit"><span class="benefit-icon" aria-hidden="true">✦</span><span><strong>Escolhas populares</strong><small>Marcas que já conhece</small></span></div><div class="benefit"><span class="benefit-icon" aria-hidden="true">◇</span><span><strong>Preços acessíveis</strong><small>Opções para vários bolsos</small></span></div><div class="benefit"><span class="benefit-icon" aria-hidden="true">♡</span><span><strong>Para cada ocasião</strong><small>Do jantar ao grande brinde</small></span></div></section>
+    <section class="catalog" id="catalogo" aria-labelledby="catalog-title"><div class="section-heading"><div><div class="eyebrow">O que vai brindar hoje?</div><h2 id="catalog-title">Favoritos da casa</h2></div><p class="section-intro">Clássicos acessíveis e escolhas para celebrar. Encontre o seu próximo favorito na selecção SB.</p></div>
+      <div class="filters" role="group" aria-label="Filtrar produtos"><button class="filter-button" type="button" data-filter="todos" aria-pressed="true">Todos</button><button class="filter-button" type="button" data-filter="vinho" aria-pressed="false">Vinhos</button><button class="filter-button" type="button" data-filter="whisky" aria-pressed="false">Whisky</button><button class="filter-button" type="button" data-filter="champanhe" aria-pressed="false">Champanhe</button><button class="filter-button" type="button" data-filter="espumante" aria-pressed="false">Espumantes</button></div>
+      <div class="product-grid" id="product-grid" aria-live="polite"></div><p class="price-note">Nota: produtos, disponibilidade e preços apresentados são exemplos ilustrativos para este protótipo. Confirme stock e preço final em Kz antes de encomendar. Venda exclusiva a maiores de 18 anos. Beba com moderação.</p>
+    </section>
+    <section class="story" id="sobre" aria-labelledby="story-title"><div class="story-art" aria-hidden="true"><div class="story-badge"><strong>SB</strong><span>Garrafeira · Angola</span></div></div><div class="story-copy"><div class="eyebrow">A nossa escolha</div><h2 id="story-title">Boa companhia.<br>Boa escolha.</h2><p>A SB Garrafeira reúne vinhos, whisky, champanhe e espumantes para momentos especiais e para os dias comuns. Queremos tornar mais fácil encontrar uma boa opção a um preço justo.</p><a class="text-link" href="#catalogo">Ver selecção SB <span>→</span></a></div></section>
+    <section class="contact-strip" aria-label="Contactar a SB"><div><strong>Tem dúvidas sobre uma garrafa?</strong><small>Fale connosco e confirme disponibilidade e preço actualizado.</small></div><a class="button-primary" href="https://wa.me/244921830068?text=Olá%20SB%20Garrafeira%2C%20gostaria%20de%20saber%20mais%20sobre%20os%20produtos%20e%20preços." target="_blank" rel="noopener noreferrer">Contactar pelo WhatsApp</a></section>
+  </main>
+  <footer class="site-footer"><div class="footer-inner"><div><div class="footer-brand">SB GARRAFEIRA</div><div>Um brinde à vida, com bons preços.</div><div class="footer-links"><button type="button" id="open-owner" data-owner-open>Área do proprietário</button><button type="button" id="open-privacy">Política de privacidade</button></div></div><div class="footer-note">Este site é um protótipo. Preços e produtos são ilustrativos; confirmar stock, entrega e valores em Kz com a SB. Consumo responsável. Venda proibida a menores de 18 anos.</div></div></footer>
+  <div class="modal-backdrop" id="owner-backdrop" aria-hidden="true"><section class="admin-modal" role="dialog" aria-modal="true" aria-labelledby="owner-title"><div id="owner-login-content"></div></section></div>
+  <div class="modal-backdrop" id="privacy-backdrop" aria-hidden="true"><section class="admin-modal privacy-text" role="dialog" aria-modal="true" aria-labelledby="privacy-title">
+    <div class="modal-heading"><h2 id="privacy-title">Política de privacidade</h2><button class="close-cart" type="button" id="close-privacy" aria-label="Fechar política">×</button></div>
+    <p><strong>Última atualização:</strong> 8 de dezembro de 2026</p>
+    <p>A SB Garrafeira respeita a privacidade dos utilizadores desta loja e trata os dados pessoais apenas para prestar informação, atendimento e processar pedidos solicitados voluntariamente.</p>
+    <h3>Dados recolhidos</h3>
+    <p>Esta versão pode recolher dados inseridos pelo utilizador ao pesquisar produtos ou iniciar um pedido pelo WhatsApp, bem como informações técnicas básicas do navegador.</p>
+    <h3>Utilização dos dados</h3>
+    <ul><li>Responder a pedidos de disponibilidade, preços e entrega.</li><li>Preparar e apresentar o catálogo solicitado pelo utilizador.</li><li>Melhorar o funcionamento e a segurança da loja.</li></ul>
+    <h3>WhatsApp e serviços externos</h3>
+    <p>Ao utilizar o botão de pedido pelo WhatsApp, o utilizador será direcionado para o serviço externo da Meta. A utilização desse serviço está sujeita às políticas da Meta e ao número de WhatsApp configurado pela SB Garrafeira.</p>
+    <h3>Armazenamento no navegador</h3>
+    <p>O protótipo guarda no navegador preferências, produtos e imagens adicionados pela área do proprietário. Estes dados podem permanecer no dispositivo até serem removidos pelo utilizador ou pelo proprietário.</p>
+    <h3>Dados de menores</h3>
+    <p>A SB Garrafeira não oferece produtos alcoólicos a menores de 18 anos. Não deve enviar dados pessoais se for menor de idade.</p>
+    <h3>Direitos e contactos</h3>
+    <p>Para solicitar acesso, alteração ou eliminação de dados, contacte a SB Garrafeira pelos canais disponibilizados nesta loja. Esta política deve ser revista antes da publicação pública com dados reais da empresa.</p>
+  </section></div>
+  <div class="cart-backdrop" id="cart-backdrop"></div><aside class="cart-panel" id="cart-panel" aria-label="Carrinho de compras" aria-hidden="true"><div class="cart-heading"><h2>O seu carrinho</h2><button class="close-cart" id="close-cart" type="button" aria-label="Fechar carrinho">×</button></div><div class="cart-items" id="cart-items"></div><div class="cart-summary"><div class="cart-total"><span>Total ilustrativo</span><span id="cart-total">0 Kz</span></div><a class="button-primary checkout-button" id="checkout-button" href="#" target="_blank" rel="noopener noreferrer" aria-disabled="true">Pedir pelo WhatsApp</a></div></aside><div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script>
+    function escapeHtml(value){
+      return String(value==null?"":value).replace(/[&<>"']/g,char=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"})[char]);
+    }
+    function safeImage(value){
+      return typeof value==="string" && /^data:image\/(?:jpeg|png|webp);base64,[a-z0-9+/=\r\n]+$/i.test(value) ? value : "";
+    }
+    const defaultProducts=[
+      {id:"jp-azeitao",name:"JP Azeitão Tinto",category:"vinho",type:"Vinho tinto · Portugal",price:4500,tag:"Boa escolha",label:"JP\nAZEITÃO"},
+      {id:"mateus-rose",name:"Mateus Rosé",category:"vinho",type:"Rosé · Portugal",price:6500,tag:"Popular",label:"MATEUS\nROSÉ"},
+      {id:"casal-garcia",name:"Casal Garcia Branco",category:"vinho",type:"Vinho verde · Portugal",price:6000,tag:"Fresco",label:"CASAL\nGARCIA"},
+      {id:"red-label",name:"Johnnie Walker Red Label",category:"whisky",type:"Whisky · 70 cl",price:18500,tag:"Clássico",label:"RED\nLABEL"},
+      {id:"black-white",name:"Black & White",category:"whisky",type:"Whisky · 70 cl",price:12500,tag:"Preço amigo",label:"BLACK &\nWHITE"},
+      {id:"jb-rare",name:"J&B Rare",category:"whisky",type:"Whisky · 70 cl",price:16000,tag:"Popular",label:"J&B\nRARE"},
+      {id:"raposeira",name:"Raposeira Reserva",category:"espumante",type:"Espumante · Portugal",price:8500,tag:"Para brindar",label:"RAPOSEIRA\nRESERVA"},
+      {id:"freixenet",name:"Freixenet Carta Nevada",category:"espumante",type:"Espumante · Espanha",price:11500,tag:"Celebração",label:"FREIXENET\nCARTA NEVADA"},
+      {id:"moet",name:"Moët & Chandon Brut",category:"champanhe",type:"Champanhe · França",price:68000,tag:"Ocasião especial",label:"MOËT\n& CHANDON"}
+    ];
+    let savedProducts=null;
+    try{savedProducts=JSON.parse(localStorage.getItem("sb_products_v1")||"null")}catch(error){savedProducts=null}
+    let products=(Array.isArray(savedProducts)?savedProducts:defaultProducts).map(product=>({...product,published:product.published!==false,image:safeImage(product.image)}));
+    const categoryNames={vinho:"Vinho",whisky:"Whisky",champanhe:"Champanhe",espumante:"Espumante"};
+    const cart=new Map();let activeFilter="todos";let toastTimer;
+    const productGrid=document.getElementById("product-grid"),searchInput=document.getElementById("product-search"),cartPanel=document.getElementById("cart-panel"),cartBackdrop=document.getElementById("cart-backdrop");
+    function formatPrice(price){return new Intl.NumberFormat("pt-AO",{maximumFractionDigits:0}).format(price)+" Kz"}
+    function renderProducts(){
+      const query=searchInput.value.trim().toLocaleLowerCase("pt");
+      const shown=products.filter(product=>product.published!==false&&(activeFilter==="todos"||product.category===activeFilter)&&(!query||(product.name+" "+product.type+" "+product.category).toLocaleLowerCase("pt").includes(query)));
+      if(!shown.length){productGrid.innerHTML='<p class="empty-state">Não encontrámos produtos com essa pesquisa. Experimente outro nome ou categoria.</p>';return}
+      productGrid.innerHTML=shown.map(product=>{
+        const bottleClass=product.category==="whisky"?"whisky":product.category==="espumante"||product.category==="champanhe"?"bubbly":"";
+        const visualImage=product.image?`<img class="product-image" src="${escapeHtml(safeImage(product.image))}" alt="${escapeHtml(product.name)}">`:`<span class="bottle-product ${bottleClass}" data-label="${escapeHtml(product.label||"SB").replace(/\n/g,"&#10;")}" aria-hidden="true"></span>`;
+        return `<article class="product-card"><div class="product-visual ${product.image?"has-image":""}"><span class="product-tag">${escapeHtml(product.tag||"Novo")}</span>${visualImage}</div><p class="product-category">${escapeHtml(categoryNames[product.category]||product.category)}</p><h3 class="product-title">${escapeHtml(product.name)}</h3><p class="product-detail">${escapeHtml(product.type||"")}</p><div class="product-bottom"><span class="product-price">${formatPrice(product.price)}<small>preço ilustrativo</small></span><button class="add-button" type="button" data-add="${escapeHtml(product.id)}" aria-label="Adicionar ${escapeHtml(product.name)} ao carrinho">+</button></div></article>`;
+      }).join("");
+    }
+    function showToast(message){const toast=document.getElementById("toast");toast.textContent=message;toast.classList.add("visible");clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.classList.remove("visible"),2300)}
+    function renderCart(){
+      const cartItems=document.getElementById("cart-items"),entries=Array.from(cart.entries()),quantity=entries.reduce((sum,entry)=>sum+entry[1],0),total=entries.reduce((sum,[id,count])=>sum+products.find(product=>product.id===id).price*count,0);
+      document.getElementById("cart-count").textContent=quantity;document.getElementById("cart-total").textContent=formatPrice(total);
+      cartItems.innerHTML=entries.length?entries.map(([id,count])=>{const product=products.find(item=>item.id===id);return `<div class="cart-item"><strong>${escapeHtml(product.name)}</strong><span>${count} × ${formatPrice(product.price)}</span><button type="button" data-remove="${escapeHtml(id)}" aria-label="Remover ${escapeHtml(product.name)}">Remover</button></div>`}).join(""):'<p class="cart-empty">O carrinho está vazio. Descubra os favoritos da casa e escolha a sua próxima garrafa.</p>';
+      const checkout=document.getElementById("checkout-button");checkout.setAttribute("aria-disabled",String(!entries.length));checkout.href=entries.length?"https://wa.me/244921830068?text="+encodeURIComponent("Olá, SB Garrafeira! Gostaria de confirmar disponibilidade e preço destes produtos: "+entries.map(([id,count])=>`${products.find(product=>product.id===id).name} (${count})`).join(", ")+`. Total ilustrativo: ${formatPrice(total)}.`):"#";
+    }
+    function setCartOpen(isOpen){cartPanel.classList.toggle("open",isOpen);cartPanel.setAttribute("aria-hidden",String(!isOpen));cartBackdrop.classList.toggle("open",isOpen);document.body.style.overflow=isOpen?"hidden":"";if(isOpen)document.getElementById("close-cart").focus()}
+    document.querySelectorAll(".filter-button").forEach(button=>button.addEventListener("click",()=>{activeFilter=button.dataset.filter;document.querySelectorAll(".filter-button").forEach(item=>item.setAttribute("aria-pressed",String(item===button)));renderProducts()}));
+    document.querySelectorAll("[data-nav-filter]").forEach(link=>link.addEventListener("click",()=>{activeFilter=link.dataset.navFilter;document.querySelectorAll(".filter-button").forEach(item=>item.setAttribute("aria-pressed",String(item.dataset.filter===activeFilter)));renderProducts()}));
+    searchInput.addEventListener("input",renderProducts);
+    productGrid.addEventListener("click",event=>{const button=event.target.closest("[data-add]");if(!button)return;const product=products.find(item=>item.id===button.dataset.add);cart.set(product.id,(cart.get(product.id)||0)+1);renderCart();showToast(`${product.name} adicionado ao carrinho.`)});
+    document.getElementById("cart-items").addEventListener("click",event=>{const button=event.target.closest("[data-remove]");if(!button)return;cart.delete(button.dataset.remove);renderCart()});
+    document.getElementById("open-cart").addEventListener("click",()=>setCartOpen(true));document.getElementById("close-cart").addEventListener("click",()=>setCartOpen(false));cartBackdrop.addEventListener("click",()=>setCartOpen(false));document.addEventListener("keydown",event=>{if(event.key==="Escape")setCartOpen(false)});
+    document.getElementById("checkout-button").addEventListener("click",event=>{if(!cart.size)event.preventDefault()});
+
+    const ownerBackdrop=document.getElementById("owner-backdrop");
+    const ownerLoginContent=document.getElementById("owner-login-content");
+    let ownerAuthenticated=false;
+    let editingId=null;
+    let draftImage="";
+
+    async function pinHash(pin){
+      const data=new TextEncoder().encode(pin);
+      const digest=await crypto.subtle.digest("SHA-256",data);
+      return Array.from(new Uint8Array(digest)).map(byte=>byte.toString(16).padStart(2,"0")).join("");
+    }
+    function setOwnerOpen(isOpen){
+      ownerBackdrop.classList.toggle("open",isOpen);
+      ownerBackdrop.setAttribute("aria-hidden",String(!isOpen));
+      document.body.style.overflow=isOpen?"hidden":"";
+    }
+    function renderOwnerLogin(){
+      const hasPin=Boolean(localStorage.getItem("sb_owner_pin_v1"));
+      ownerLoginContent.innerHTML=`<div class="modal-heading"><h2 id="owner-title">${hasPin?"Área do proprietário":"Criar acesso proprietário"}</h2><button class="close-cart" type="button" id="close-owner" aria-label="Fechar área do proprietário">×</button></div><form class="login-panel" id="owner-login"><p>${hasPin?"Introduza o PIN criado para gerir os produtos desta loja.":"Crie um PIN de pelo menos 4 dígitos. Esta proteção é local ao navegador; para um site público use autenticação no servidor."}</p><label for="owner-pin">PIN</label><input id="owner-pin" type="password" inputmode="numeric" minlength="4" maxlength="12" autocomplete="${hasPin?"current-password":"new-password"}" required><button class="button-primary" type="submit">${hasPin?"Entrar":"Criar PIN"}</button></form>`;
+      document.getElementById("close-owner").addEventListener("click",()=>setOwnerOpen(false));
+      document.getElementById("owner-login").addEventListener("submit",async event=>{
+        event.preventDefault();
+        const pin=document.getElementById("owner-pin").value.trim();
+        if(!/^\d{4,12}$/.test(pin)){showToast("Use apenas números, com pelo menos 4 dígitos.");return}
+        const hash=await pinHash(pin);
+        if(hasPin){
+          const lockUntil=Number(localStorage.getItem("sb_owner_lock_v1")||"0");
+          if(Date.now()<lockUntil){showToast("Muitas tentativas. Aguarde antes de tentar novamente.");return}
+          if(hash!==localStorage.getItem("sb_owner_pin_v1")){
+            const failed=Number(localStorage.getItem("sb_owner_attempts_v1")||"0")+1;
+            localStorage.setItem("sb_owner_attempts_v1",String(failed));
+            if(failed>=5){
+              localStorage.setItem("sb_owner_lock_v1",String(Date.now()+15*60*1000));
+              localStorage.setItem("sb_owner_attempts_v1","0");
+              showToast("Acesso bloqueado por 15 minutos após várias tentativas.");
+            }else{
+              showToast(`PIN incorrecto. Tentativas restantes: ${5-failed}.`);
+            }
+            return;
+          }
+          localStorage.removeItem("sb_owner_attempts_v1");
+          localStorage.removeItem("sb_owner_lock_v1");
+        }else{
+          localStorage.setItem("sb_owner_pin_v1",hash);
+        }
+        ownerAuthenticated=true;
+        renderOwnerPanel();
+        showToast("Área do proprietário aberta.");
+      });
+    }
+    function saveProducts(){
+      try{localStorage.setItem("sb_products_v1",JSON.stringify(products))}catch(error){showToast("Não foi possível guardar: dados ou imagem demasiado grandes.");return}
+      renderProducts();
+      renderCart();
+    }
+    function resetAdminForm(){
+      editingId=null;draftImage="";
+      document.getElementById("admin-name").value="";
+      document.getElementById("admin-category").value="vinho";
+      document.getElementById("admin-type").value="";
+      document.getElementById("admin-price").value="";
+      document.getElementById("admin-tag").value="";
+      document.getElementById("admin-published").checked=true;
+      document.getElementById("admin-preview").innerHTML='<span>Pré-visualização da imagem</span>';
+    }
+    function renderOwnerPanel(){
+      ownerLoginContent.innerHTML=`<div class="modal-heading"><h2 id="owner-title">Produtos — área do proprietário</h2><button class="close-cart" type="button" id="close-owner" aria-label="Fechar área do proprietário">×</button></div><div class="admin-layout"><form class="admin-form" id="admin-form"><h3>Novo produto ou edição</h3><div class="form-grid"><label class="form-field full">Nome do produto<input id="admin-name" required maxlength="80"></label><label class="form-field">Categoria<select id="admin-category"><option value="vinho">Vinho</option><option value="whisky">Whisky</option><option value="champanhe">Champanhe</option><option value="espumante">Espumante</option></select></label><label class="form-field">Preço em Kz<input id="admin-price" type="number" min="0" step="1" required></label><label class="form-field full">Descrição / origem / volume<input id="admin-type" maxlength="100" placeholder="Ex.: Vinho tinto · Portugal · 75 cl"></label><label class="form-field full">Etiqueta curta<input id="admin-tag" maxlength="30" placeholder="Ex.: Mais vendido"></label><label class="form-field full">Imagem do produto<input id="admin-image" type="file" accept="image/jpeg,image/png,image/webp"></label></div><div class="image-preview" id="admin-preview"><span>Pré-visualização da imagem</span></div><label class="published-status"><input id="admin-published" type="checkbox" checked> Publicado no catálogo</label><div class="admin-actions"><button class="button-primary" type="submit">Guardar e publicar</button><button class="secondary-button" type="button" id="reset-admin">Limpar</button></div></form><section class="admin-products"><h3>Catálogo publicado e rascunhos</h3><div class="admin-list" id="admin-list"></div></section></div>`;
+      document.getElementById("close-owner").addEventListener("click",()=>setOwnerOpen(false));
+      document.getElementById("reset-admin").addEventListener("click",resetAdminForm);
+      document.getElementById("admin-image").addEventListener("change",event=>{
+        const file=event.target.files&&event.target.files[0];if(!file)return;
+        if(file.size>900000){showToast("Escolha uma imagem com menos de 900 KB.");event.target.value="";return}
+        const reader=new FileReader();reader.onload=()=>{draftImage=String(reader.result);document.getElementById("admin-preview").innerHTML=`<img src="${draftImage}" alt="Pré-visualização">`};reader.readAsDataURL(file);
+      });
+      document.getElementById("admin-form").addEventListener("submit",event=>{
+        event.preventDefault();
+        const name=document.getElementById("admin-name").value.trim();
+        const category=document.getElementById("admin-category").value;
+        const type=document.getElementById("admin-type").value.trim();
+        const price=Number(document.getElementById("admin-price").value);
+        const tag=document.getElementById("admin-tag").value.trim();
+        const published=document.getElementById("admin-published").checked;
+        if(!name||!Number.isFinite(price)||price<0){showToast("Preencha o nome e um preço válido.");return}
+        if(editingId){
+          const index=products.findIndex(product=>product.id===editingId);
+          if(index>=0){const existing=products[index];products[index]={...existing,name,category,type,price,tag,published,image:draftImage||existing.image||""}}
+        }else{
+          products.unshift({id:"sb-"+Date.now(),name,category,type,price,tag,published,image:draftImage,label:name.replace(" ","\n").toUpperCase()});
+        }
+        saveProducts();resetAdminForm();renderOwnerList();
+        showToast(published?"Produto guardado e publicado.":"Produto guardado como rascunho.");
+      });
+      renderOwnerList();
+    }
+    function renderOwnerList(){
+      const list=document.getElementById("admin-list");if(!list)return;
+      list.innerHTML=products.map(product=>`<div class="admin-list-item"><div class="admin-thumb">${product.image?`<img src="${escapeHtml(safeImage(product.image))}" alt="">`:"SB"}</div><div><strong>${escapeHtml(product.name)}</strong><small>${formatPrice(product.price)} · ${product.published===false?"Rascunho":"Publicado"}</small></div><div class="admin-list-actions"><button type="button" data-edit="${escapeHtml(product.id)}">Editar</button><button type="button" data-toggle="${escapeHtml(product.id)}">${product.published===false?"Publicar":"Ocultar"}</button><button type="button" data-delete="${escapeHtml(product.id)}">Excluir</button></div></div>`).join("");
+    }
+    document.getElementById("open-owner").addEventListener("click",()=>{setOwnerOpen(true);if(ownerAuthenticated)renderOwnerPanel();else renderOwnerLogin()});
+    document.getElementById("owner-login-content").addEventListener("click",event=>{
+      const edit=event.target.closest("[data-edit]"),toggle=event.target.closest("[data-toggle]"),remove=event.target.closest("[data-delete]");
+      if(edit){const product=products.find(item=>item.id===edit.dataset.edit);if(!product)return;editingId=product.id;draftImage="";document.getElementById("admin-name").value=product.name;document.getElementById("admin-category").value=product.category;document.getElementById("admin-type").value=product.type||"";document.getElementById("admin-price").value=product.price;document.getElementById("admin-tag").value=product.tag||"";document.getElementById("admin-published").checked=product.published!==false;document.getElementById("admin-preview").innerHTML=product.image?`<img src="${product.image}" alt="Pré-visualização">`:"<span>Pré-visualização da imagem</span>";document.getElementById("admin-name").focus()}
+      if(toggle){const product=products.find(item=>item.id===toggle.dataset.toggle);if(!product)return;product.published=product.published===false;saveProducts();renderOwnerList();showToast(product.published?"Produto publicado.":"Produto ocultado.");}
+      if(remove){const product=products.find(item=>item.id===remove.dataset.delete);if(!product||!window.confirm(`Excluir "${product.name}" do catálogo?`))return;products=products.filter(item=>item.id!==product.id);saveProducts();renderOwnerList();showToast("Produto excluído.");}
+    });
+    ownerBackdrop.addEventListener("click",event=>{if(event.target===ownerBackdrop)setOwnerOpen(false)});
+    document.getElementById("open-privacy").addEventListener("click",()=>{document.getElementById("privacy-backdrop").classList.add("open");document.getElementById("privacy-backdrop").setAttribute("aria-hidden","false");document.body.style.overflow="hidden"});
+    document.getElementById("close-privacy").addEventListener("click",()=>{document.getElementById("privacy-backdrop").classList.remove("open");document.getElementById("privacy-backdrop").setAttribute("aria-hidden","true");document.body.style.overflow=""});
+    document.getElementById("privacy-backdrop").addEventListener("click",event=>{if(event.target.id==="privacy-backdrop"){document.getElementById("privacy-backdrop").classList.remove("open");document.body.style.overflow=""}});
+    document.addEventListener("keydown",event=>{if(event.key==="Escape"){setOwnerOpen(false);document.getElementById("privacy-backdrop").classList.remove("open");document.body.style.overflow=""}});
+
+    const ageGate=document.getElementById("age-gate");
+    if(localStorage.getItem("sb_age_confirmed_v1")==="true"){
+      ageGate.hidden=true;
+    }else{
+      ageGate.hidden=false;
+      document.body.style.overflow="hidden";
+    }
+    document.getElementById("age-confirm").addEventListener("click",()=>{
+      localStorage.setItem("sb_age_confirmed_v1","true");
+      ageGate.hidden=true;
+      document.body.style.overflow="";
+    });
+    document.getElementById("age-reject").addEventListener("click",()=>{
+      ageGate.hidden=false;
+      window.location.replace("about:blank");
+    });
+
+    renderProducts();renderCart();
+  </script>
+</body>
+</html>
